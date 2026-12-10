@@ -18,6 +18,12 @@
      scroll-padding-top: 90px
  }
 
+ html,
+ body {
+     width: 100%;
+     overflow-x: hidden;
+ }
+
  body {
      margin: 0;
      background: var(--bg);
