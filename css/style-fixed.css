@@ -1107,3 +1107,177 @@
      height: 100%;
      background: linear-gradient(90deg, #57d8c5, #8d8aff)
  }
+
+
+/* =========================================================
+   RESPONSIVE OVERFLOW FIX
+   Prevent decorative elements and long text from widening
+   the layout on small screens.
+   ========================================================= */
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    position: relative;
+}
+
+main,
+section,
+.container,
+.container-fluid,
+.row,
+[class*="col-"] {
+    min-width: 0;
+}
+
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+.hero-section,
+#about,
+#skills,
+#projects,
+#education,
+#contact,
+.site-footer {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.hero-visual {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.profile-card,
+.code-window,
+.about-panel,
+.project-card,
+.project-content,
+.timeline-card,
+.contact-panel,
+.contact-links a {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.info-row strong,
+.info-row a,
+.contact-links a span,
+.project-content h3,
+.project-content p,
+.learning-note,
+.timeline-card,
+.site-footer {
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.project-meta {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+}
+
+.contact-links a span {
+    flex: 1 1 auto;
+}
+
+.hero-bottom-line {
+    min-width: 0;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 575px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero-section h1 {
+        font-size: clamp(2.6rem, 11vw, 3.6rem);
+        letter-spacing: -2px;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-role {
+        flex-wrap: wrap;
+        font-size: 1.15rem;
+    }
+
+    .availability {
+        max-width: 100%;
+        white-space: normal;
+        letter-spacing: .7px;
+    }
+
+    .hero-socials {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .hero-visual {
+        height: 340px;
+    }
+
+    .orbit-a {
+        width: min(320px, 95vw);
+    }
+
+    .orbit-b {
+        width: min(270px, 82vw);
+    }
+
+    .chip-html {
+        left: 2px;
+    }
+
+    .chip-js {
+        right: 2px;
+    }
+
+    .hero-bottom-line {
+        letter-spacing: .6px;
+    }
+
+    .section-heading h2,
+    .contact-panel h2 {
+        overflow-wrap: anywhere;
+        letter-spacing: -1.2px;
+    }
+
+    .about-panel {
+        padding: 20px 18px;
+    }
+
+    .contact-panel {
+        padding: 26px 18px;
+    }
+
+    .timeline {
+        margin-left: 4px;
+        padding-left: 24px;
+    }
+
+    .timeline-dot {
+        left: -31px;
+    }
+
+    .timeline-card {
+        padding: 19px 16px;
+    }
+
+    .site-footer .container {
+        overflow-wrap: anywhere;
+    }
+}
